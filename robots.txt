@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mycozyhomeuk-wq.github.io/woodora-living/sitemap.xml
